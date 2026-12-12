@@ -1,0 +1,90 @@
+{
+  "type": "FeatureCollection",
+  "name": "GeoReader Europe exploratory satellite sample points",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.8,
+          37.9
+        ]
+      },
+      "properties": {
+        "country": "Spain",
+        "sample_label": "C\u00f3rdoba-area sample, Spain (not country-representative)",
+        "scene_id": "S2A_30SUH_20261210_0_L2A",
+        "acquisition_datetime_utc": "2026-12-10T11:10:41.341000Z",
+        "sentinel_mgrs_tile": "30SUH",
+        "stac_item_level_eo_cloud_cover_percent_as_reported": 0.001232,
+        "stac_item_url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_30SUH_20261210_0_L2A",
+        "image_filename": "spain_sentinel2_tci_rgb.png",
+        "image_type": "crop"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.91,
+          38.57
+        ]
+      },
+      "properties": {
+        "country": "Portugal",
+        "sample_label": "\u00c9vora-area sample, Portugal (not country-representative)",
+        "scene_id": "S2B_29SNC_20261209_0_L2A",
+        "acquisition_datetime_utc": "2026-12-09T11:30:46.399000Z",
+        "sentinel_mgrs_tile": "29SNC",
+        "stac_item_level_eo_cloud_cover_percent_as_reported": 0.021705,
+        "stac_item_url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_29SNC_20261209_0_L2A",
+        "image_filename": "portugal_sentinel2_tci_rgb.png",
+        "image_type": "crop"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.95,
+          40.55
+        ]
+      },
+      "properties": {
+        "country": "Greece",
+        "sample_label": "Thessaloniki-plain sample, Greece (not country-representative)",
+        "scene_id": "S2C_34TFK_20261208_0_L2A",
+        "acquisition_datetime_utc": "2026-12-08T09:29:20.748000Z",
+        "sentinel_mgrs_tile": "34TFK",
+        "stac_item_level_eo_cloud_cover_percent_as_reported": 3.072349,
+        "stac_item_url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_34TFK_20261208_0_L2A",
+        "image_filename": "greece_full_scene_preview.jpg",
+        "image_type": "scene_preview"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.69,
+          45.55
+        ]
+      },
+      "properties": {
+        "country": "Croatia",
+        "sample_label": "Osijek-area sample, Croatia (not country-representative)",
+        "scene_id": "S2B_34TCR_20261212_0_L2A",
+        "acquisition_datetime_utc": "2026-12-12T09:57:56.594000Z",
+        "sentinel_mgrs_tile": "34TCR",
+        "stac_item_level_eo_cloud_cover_percent_as_reported": 0.586465,
+        "stac_item_url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_34TCR_20261212_0_L2A",
+        "image_filename": "croatia_full_scene_preview.jpg",
+        "image_type": "scene_preview"
+      }
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "created_utc": "2026-12-12T20:44:14.350135+00:00",
+  "data_source": "Element 84 Earth Search STAC API",
+  "collection": "sentinel-2-l2a",
+  "query_scope": "STAC Point intersects; 2026-01-01 through 2026-12-12 UTC",
+  "samples": [
+    {
+      "country": "Spain",
+      "sample_label": "C\u00f3rdoba-area sample, Spain (not country-representative)",
+      "sample_is_representative": false,
+      "sample_point_wgs84": {
+        "longitude": -4.8,
+        "latitude": 37.9
+      },
+      "scene_id": "S2A_30SUH_20261210_0_L2A",
+      "acquisition_datetime_utc": "2026-12-10T11:10:41.341000Z",
+      "sentinel_mgrs_tile": "30SUH",
+      "platform": "sentinel-2a",
+      "stac_item_level_eo_cloud_cover_percent_as_reported": 0.001232,
+      "collection": "sentinel-2-l2a",
+      "license": null,
+      "stac_item_url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_30SUH_20261210_0_L2A",
+      "image_asset_key": "visual",
+      "image_asset_href": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/30/S/UH/2026/12/S2A_30SUH_20261210_0_L2A/TCI.tif",
+      "image_asset_type": "image/tiff; application=geotiff; profile=cloud-optimized",
+      "image_filename": "spain_sentinel2_tci_rgb.png",
+      "image_type": "crop",
+      "image_dimensions_px": [
+        256,
+        256
+      ],
+      "image_notes": "256 \u00d7 256 native-grid RGB window centered at this point, nominal 10 m/pixel (~2.56 km square), read from the STAC visual TCI COG and saved losslessly as PNG. Pixel values vary; image is nonblank.",
+      "quality_note": "STAC eo:cloud_cover is scene/tile-level metadata, not a measurement over this sample crop or point.",
+      "nominal_pixel_size_m": 10,
+      "approximate_crop_span_m": [
+        2560,
+        2560
+      ],
+      "cropping_source": "visual TCI COG; exact native-grid window centered on WGS84 sample point after CRS transform; no resampling/reprojection.",
+      "mgrs_tile_note": "Tile code parsed from the Sentinel scene ID; s2:mgrs_tile was absent in the returned STAC feature."
+    },
+    {
+      "country": "Portugal",
+      "sample_label": "\u00c9vora-area sample, Portugal (not country-representative)",
+      "sample_is_representative": false,
+      "sample_point_wgs84": {
+        "longitude": -7.91,
+        "latitude": 38.57
+      },
+      "scene_id": "S2B_29SNC_20261209_0_L2A",
+      "acquisition_datetime_utc": "2026-12-09T11:30:46.399000Z",
+      "sentinel_mgrs_tile": "29SNC",
+      "platform": "sentinel-2b",
+      "stac_item_level_eo_cloud_cover_percent_as_reported": 0.021705,
+      "collection": "sentinel-2-l2a",
+      "license": null,
+      "stac_item_url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_29SNC_20261209_0_L2A",
+      "image_asset_key": "visual",
+      "image_asset_href": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/29/S/NC/2026/12/S2B_29SNC_20261209_0_L2A/TCI.tif",
+      "image_asset_type": "image/tiff; application=geotiff; profile=cloud-optimized",
+      "image_filename": "portugal_sentinel2_tci_rgb.png",
+      "image_type": "crop",
+      "image_dimensions_px": [
+        256,
+        256
+      ],
+      "image_notes": "256 \u00d7 256 native-grid RGB window centered at this point, nominal 10 m/pixel (~2.56 km square), read from the STAC visual TCI COG and saved losslessly as PNG. Pixel values vary; image is nonblank.",
+      "quality_note": "STAC eo:cloud_cover is scene/tile-level metadata, not a measurement over this sample crop or point.",
+      "nominal_pixel_size_m": 10,
+      "approximate_crop_span_m": [
+        2560,
+        2560
+      ],
+      "cropping_source": "visual TCI COG; exact native-grid window centered on WGS84 sample point after CRS transform; no resampling/reprojection.",
+      "mgrs_tile_note": "Tile code parsed from the Sentinel scene ID; s2:mgrs_tile was absent in the returned STAC feature."
+    },
+    {
+      "country": "Greece",
+      "sample_label": "Thessaloniki-plain sample, Greece (not country-representative)",
+      "sample_is_representative": false,
+      "sample_point_wgs84": {
+        "longitude": 22.95,
+        "latitude": 40.55
+      },
+      "scene_id": "S2C_34TFK_20261208_0_L2A",
+      "acquisition_datetime_utc": "2026-12-08T09:29:20.748000Z",
+      "sentinel_mgrs_tile": "34TFK",
+      "platform": "sentinel-2c",
+      "stac_item_level_eo_cloud_cover_percent_as_reported": 3.072349,
+      "collection": "sentinel-2-l2a",
+      "license": null,
+      "stac_item_url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_34TFK_20261208_0_L2A",
+      "image_asset_key": "thumbnail",
+      "image_asset_href": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/34/T/FK/2026/12/S2C_34TFK_20261208_0_L2A/preview.jpg",
+      "image_asset_type": "image/jpeg",
+      "image_filename": "greece_full_scene_preview.jpg",
+      "image_type": "scene_preview",
+      "image_dimensions_px": [
+        343,
+        343
+      ],
+      "image_notes": "Original STAC preview JPEG for the whole Sentinel scene. It is not a coordinate crop; preview has no georeferenced pixel grid in the STAC asset metadata, so the sample point is not marked on it. Multiple COG crop reads failed with incomplete encoded-tile data.",
+      "quality_note": "STAC eo:cloud_cover is scene/tile-level metadata, not a measurement over this sample crop or point.",
+      "roi_is_georeferenced_in_image": false,
+      "crop_attempted": true,
+      "crop_attempt_result": "No validated nonblank pixel crop was obtained; see image_notes.",
+      "mgrs_tile_note": "Tile code parsed from the Sentinel scene ID; s2:mgrs_tile was absent in the returned STAC feature."
+    },
+    {
+      "country": "Croatia",
+      "sample_label": "Osijek-area sample, Croatia (not country-representative)",
+      "sample_is_representative": false,
+      "sample_point_wgs84": {
+        "longitude": 18.69,
+        "latitude": 45.55
+      },
+      "scene_id": "S2B_34TCR_20261212_0_L2A",
+      "acquisition_datetime_utc": "2026-12-12T09:57:56.594000Z",
+      "sentinel_mgrs_tile": "34TCR",
+      "platform": "sentinel-2b",
+      "stac_item_level_eo_cloud_cover_percent_as_reported": 0.586465,
+      "collection": "sentinel-2-l2a",
+      "license": null,
+      "stac_item_url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_34TCR_20261212_0_L2A",
+      "image_asset_key": "thumbnail",
+      "image_asset_href": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/34/T/CR/2026/12/S2B_34TCR_20261212_0_L2A/preview.jpg",
+      "image_asset_type": "image/jpeg",
+      "image_filename": "croatia_full_scene_preview.jpg",
+      "image_type": "scene_preview",
+      "image_dimensions_px": [
+        343,
+        343
+      ],
+      "image_notes": "Original STAC preview JPEG for the whole Sentinel scene. It is not a coordinate crop; preview has no georeferenced pixel grid in the STAC asset metadata, so the sample point is not marked on it. The attempted 256 \u00d7 256 COG window at the sample returned only zero/nodata values; a nearby alternate-point COG read hit incomplete encoded-tile data.",
+      "quality_note": "STAC eo:cloud_cover is scene/tile-level metadata, not a measurement over this sample crop or point.",
+      "roi_is_georeferenced_in_image": false,
+      "crop_attempted": true,
+      "crop_attempt_result": "No validated nonblank pixel crop was obtained; see image_notes.",
+      "mgrs_tile_note": "Tile code parsed from the Sentinel scene ID; s2:mgrs_tile was absent in the returned STAC feature."
+    }
+  ]
+}
