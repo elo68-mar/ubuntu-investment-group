@@ -1,0 +1,1 @@
+window.__founderPhoto+="pUqAFSpUqAFSpUqAFSpUqAFSpUqAFSpUqAFSpUqAFSpUqAFSpUqAFSpUqAFXDkkhR+f0ruuEHUnvQB//2Q==";
